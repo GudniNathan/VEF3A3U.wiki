@@ -56,8 +56,8 @@ Næst þarftu að setja þessar línur allar inn í settings.py skránna. Láttu
     PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
     STATIC_ROOT = os.path.join(PROJECT_DIR, 'static')
     
-    
-    STATIC_PATH = os.path.join(BASE_DIR,'static') #Herna geturu latid static skrar fyrir oll app.
+    #Herna geturu latid static skrar fyrir oll app.
+    STATIC_PATH = os.path.join(BASE_DIR,'static')
     
     # Thessi lina bendir a thad sama og ngingx skrain
     STATIC_URL = '/static/' # You may find this is already defined as such.
