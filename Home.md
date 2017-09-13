@@ -5,6 +5,8 @@ Hér er hægt að finna flestar þær upplýsingar sem ég nýtti mér við djan
 
 Ég notaði þetta fullt frá DigitalOcean community:  
 https://www.digitalocean.com/community/tutorials/how-to-use-the-django-one-click-install-image-for-ubuntu-16-04 
+og þetta:
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
 Frábært django video tutorial:  
 https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK  
