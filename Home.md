@@ -4,7 +4,7 @@ Hér er hægt að finna flestar þær upplýsingar sem ég nýtti mér við djan
 Ég notaði í grunninn "Django 1.8.7 on 16.04" one-click-app frá DigitalOcean. Mikilvægustu hlutirnir sem það kom með er Django, gunicorn og nginx.
 
 Ég notaði þetta fullt frá DigitalOcean community:  
-https://www.digitalocean.com/community/tutorials/how-to-use-the-django-one-click-install-image-for-ubuntu-16-04 
+https://www.digitalocean.com/community/tutorials/how-to-use-the-django-one-click-install-image-for-ubuntu-16-04   
 og þetta:  
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04  
 
