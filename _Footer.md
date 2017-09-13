@@ -1,0 +1,1 @@
+Guðni Natan Gunnarsson, 2017
