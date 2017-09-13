@@ -12,9 +12,3 @@ https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK
   **ATH að þetta er gert á local vél án þess að hafa nginx on gunicorn svo það eru ýmsir hlutir sem virka öðruvísi á servernum.**   
 
 Til þess að hjálpa til með það gerði ég mitt eigið tutorial sem er hægt að lesa [[hérna|0.-Mitt-auka-tutorial]].
-
-## Hvernig á ég að setja upp https?
-asdasdasd
-
-## Hvernig á ég að nota gagnagrunn?
-asdasdasd
