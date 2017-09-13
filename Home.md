@@ -77,7 +77,6 @@ Síðan læturu static-skrárnar þínar inn og keyrir þessar skipanir (þarft 
 
 
 ## Hvernig set ég upp mitt eigið lén?
-asdasdasd
 Það getur verið mjög þægilegt að nota lén í staðinn fyrir hreina IP tölu. Það er líka nauðsynlegt að hafa lén fyrir HTTPS. Fyrsta skrefið er að benda léninu á ip töluna. Það er til nóg af upplýsingum á netinu til að gera þetta. DigitalOcean bíður líka upp á DNS þjónustu ókeypis með vefþjóninum. Aðalvandinn kemur þegar þú reynir að tengjast við síðuna.
 Þá færðu örugglega upp eitthvað svona:
 ![502 villa](https://i.imgur.com/4f57dIT.png)
