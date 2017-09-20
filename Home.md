@@ -13,4 +13,8 @@ https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK
 
   **ATH að þetta er gert á local vél án þess að hafa nginx on gunicorn svo það eru ýmsir hlutir sem virka öðruvísi á servernum.**   
 
+
+HTTP/2 Tutorial:
+https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-with-http-2-support-on-ubuntu-16-04
+
 Til þess að hjálpa til með það gerði ég mitt eigið tutorial sem er hægt að lesa [[hérna|0.-Mitt-auka-tutorial]].
