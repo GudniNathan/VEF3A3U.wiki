@@ -13,6 +13,6 @@ Hér er hægt að finna flestar þær upplýsingar sem ég nýtti mér við djan
 * [Um template tungumálið í Django](https://docs.djangoproject.com/en/1.8/ref/templates/language/)
 
 
-* [HTTP/2 Tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-with-http-2-support-on-ubuntu-16-04)  
+* [HTTP/2 með Nginx Tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-with-http-2-support-on-ubuntu-16-04)  
 
 Til þess að hjálpa til með compatability vandamál með digitalocean, og til að hjálpa með að setja upp allar config skrár gerði ég mitt eigið tutorial sem er hægt að lesa [[hérna|0.-Mitt-auka-tutorial]].
