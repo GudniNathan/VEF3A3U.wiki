@@ -12,6 +12,8 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK  
   **ATH að þetta er gert á local vél án þess að hafa nginx on gunicorn svo það eru ýmsir hlutir sem virka öðruvísi á servernum.**   
 
+* [Um template tungumálið í Django](https://docs.djangoproject.com/en/1.8/ref/templates/language/)
+
 
 * HTTP/2 Tutorial:  
 https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-with-http-2-support-on-ubuntu-16-04
